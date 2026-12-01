@@ -33,6 +33,7 @@ IPMA via data.promptugal.news (cl-6.weather, cl-6.data): Lisbon, Porto, Faro, th
 At most two slots proposed to Dinis (for example the opening shot and the lead story's cutaway), each with cl-6.higgsfield's credit estimate. If he says no, the code-drawn version ships.
 
 ## Higgsfield briefs from cl-6.higgsfield (1 Dec, 0 credits spent; all wait on Dinis's key, limit, account and yes per slot)
+The briefs in full: higgsfield/briefs/2026-12-01-newsreel-2-three-clips.md (NR2-01 to NR2-03) and higgsfield/briefs/2026-12-01-NR2-04-smartex.md; the desk's ledger: higgsfield/ledger.json.
 | id | Story | Lead's answer | Estimate |
 |---|---|---|---|
 | NR2-01 | S90 gigafactory | yes if the journalist confirms it moved since No. 1; no reference plate until account C answers | about 14.5, ceiling 29 |
