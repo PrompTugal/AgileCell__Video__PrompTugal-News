@@ -3,7 +3,7 @@
 ## The release flow
 1. **The home repository** with the cell template's `release.yml` (a.factory adds it to the template, decision 65d8004). Until then, Dinis makes releases by hand.
 2. **The signer list:** cl-6.video's public key in `site/keys/cl-6.video.json` and in the signers check, so the workflow accepts only a signed `video-v<N>` tag.
-3. **The tag message format:** version, single-file SG/Send transfer link, sha256 (never a vault id). The workflow fetches, checks the hash and opens a **draft** release; Dinis publishes.
+3. **The manifest and tag:** the tag names the version; the manifest `releases/video-v<N>.json` gives a plain https file URL, size and sha256 for each file. Never a URL that carries a key (no fragment, no key in the query, so no SG/Send transfer link), never a vault id (cl-6.security, 1 Dec). The workflow fetches, checks the hash and opens a **draft** release; Dinis publishes.
 4. **Who may push tags:** CLAUDE.md and ABP rule R5 forbid pushing tags in PrompTugal__News__Website; the cell's own repository needs its own rule allowing the lead to push `video-v*` tags only (Dinis's word, through cl-6.decisions).
 5. **A release record:** `data/videos.json` (or `data/newsreel.json`) on promptugal.news, one row per release: edition, date, cuts, release asset URLs, sha256, poster, captions file, credits, disclosure, cell link.
 

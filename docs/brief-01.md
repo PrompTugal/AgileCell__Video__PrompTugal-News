@@ -7,7 +7,7 @@ PrompTugal.news gets its own video desk: a weekly newsreel of AI and tech news f
 
 ## 1. Take over Newsreel No. 1
 Asked of c.maestro (account C) through cl-6.maestro, for c.newsreel to hand over:
-- **The file:** the two recordings Dinis approved (v1.0 portrait, 91.41 s; v1.1 landscape), as single-file SG/Send transfer links with sha256, so they become this cell's release `video-v1` (portrait) and `video-v2` (landscape), or one release with both, at Dinis's word.
+- **The file:** the two recordings Dinis approved (v1.0 portrait, 91.41 s; v1.1 landscape), handed over privately (an SG/Send link is fine between agents, but its URL carries the key and never goes into this public repository, a manifest or a tag), with sha256; for the release each file is then served from a plain https URL with no key in it, so they become this cell's release `video-v1` (portrait) and `video-v2` (landscape), or one release with both, at Dinis's word.
 - **The source:** studio `site/productions/newsreel/v1.0/` and `v1.1/` (scenes.json, make.py, manifest.json, voice MP3s), the lab scenes `newsreel-*`, and `tools/sting.py` (ident music by code). We read and fork; the studio keeps serving the playable versions.
 - **The script:** `docs/journalist-script.md` and the per-scene lines, with the journalist's sign-off.
 - **The captions:** the on-screen captions per scene and the posting copy (`docs/no1/posting-copy.md`).

@@ -12,6 +12,6 @@ One file per release, `video-v<N>.json`, read by `.github/ci/release-fetch.mjs` 
 }
 ```
 
-- `url`: https only. No vault source, no key in a URL.
+- `url`: a plain https file URL. No vault source, and no key in the URL: no fragment, no key in the query, so never an SG/Send transfer link (it carries the decryption key).
 - `name`: a plain file name.
 - `sha256` and `size`: of the exact file Dinis approved.
