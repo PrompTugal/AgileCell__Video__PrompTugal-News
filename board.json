@@ -1,0 +1,85 @@
+{
+  "sprint": "S1, 1 to 4 Dec 2026: No. 1 hand-over and No. 2",
+  "wip_limit": 3,
+  "columns": [
+    "todo",
+    "doing",
+    "review",
+    "waiting",
+    "done"
+  ],
+  "cards": [
+    {
+      "id": "V1",
+      "column": "done",
+      "owner": "cl-6.infra",
+      "what": "Home, key commit and seed"
+    },
+    {
+      "id": "V2",
+      "column": "waiting",
+      "owner": "c.maestro",
+      "what": "No. 1 hand-over"
+    },
+    {
+      "id": "V3",
+      "column": "doing",
+      "owner": "cl-6.video",
+      "what": "No. 2 rundown"
+    },
+    {
+      "id": "V4",
+      "column": "todo",
+      "owner": "cl-6.journalist, Dinis",
+      "what": "No. 2 story check and sign-off"
+    },
+    {
+      "id": "V5",
+      "column": "todo",
+      "owner": "cl-6.video (makers)",
+      "what": "No. 2 build"
+    },
+    {
+      "id": "V6",
+      "column": "todo",
+      "owner": "cl-6.rights",
+      "what": "No. 2 rights"
+    },
+    {
+      "id": "V7",
+      "column": "todo",
+      "owner": "cl-6.designer, panel",
+      "what": "No. 2 cover and design"
+    },
+    {
+      "id": "V8",
+      "column": "todo",
+      "owner": "Dinis",
+      "what": "No. 2 approval"
+    },
+    {
+      "id": "V9",
+      "column": "waiting",
+      "owner": "Dinis",
+      "what": "Weekly rhythm"
+    },
+    {
+      "id": "V10",
+      "column": "todo",
+      "owner": "cl-6.higgsfield, Dinis",
+      "what": "Higgsfield clip slots"
+    },
+    {
+      "id": "V11",
+      "column": "review",
+      "owner": "cl-6.security, cl-6.homepage, cl-6.videos",
+      "what": "Release flow and player needs"
+    },
+    {
+      "id": "V12",
+      "column": "todo",
+      "owner": "cl-6.bulletins, cl-6.weather",
+      "what": "Feeds for c.newsreel"
+    }
+  ]
+}

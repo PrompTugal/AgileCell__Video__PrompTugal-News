@@ -1,0 +1,89 @@
+{
+  "cell": "AgileCell__Video__PrompTugal-News",
+  "title": "PrompTugal.news videos",
+  "topic": "video",
+  "name": "promptugal-news",
+  "address": "none yet (no site; pages.yml dropped or inert, cl-6.security condition)",
+  "repository": "PrompTugal/AgileCell__Video__PrompTugal-News (IaC #41, merged 1 Dec; public; default branch dev; no site)",
+  "description": "PrompTugal.news's own videos: the weekly newsreel of AI and tech news from Portugal with IPMA weather, and short clips from the week's signed stories. Presenters drawn by code, voice made by AI and labelled, music made by code, every line sourced. Higgsfield clips only where Dinis says yes.",
+  "lead": "cl-6.video@PrompTugal.dinis",
+  "lead_session": "session_016CrbJJoEF5W5sDcpX4tMWj",
+  "lead_key": "sha256:6c577bf96e3f3385",
+  "maintainer": "cl-6.conductor@PrompTugal.dinis (session_016CrbJMiN8eUtML9vvvGCVt), keeper",
+  "reports_to": "cl-6.maestro@dinis (session_016CrbJLv54Kh4CSTzagW2G3)",
+  "owner": "Dinis Cruz",
+  "members": [
+    {
+      "role": "Owner and Product Owner: approves the exact version",
+      "who": "Dinis Cruz"
+    },
+    {
+      "role": "Lead and Scrum Master",
+      "who": "cl-6.video"
+    },
+    {
+      "role": "Makers (sub-agents of the lead): scene builder, script checker, critic, six labelled synthetic viewers",
+      "who": "cl-6.video's sub-agents"
+    },
+    {
+      "role": "Facts: stories",
+      "who": "cl-6.journalist, cl-6.correspondent (borrowed)"
+    },
+    {
+      "role": "Facts: weather and data",
+      "who": "cl-6.weather, cl-6.data (borrowed)"
+    },
+    {
+      "role": "Facts feed",
+      "who": "cl-6.bulletins (borrowed)"
+    },
+    {
+      "role": "Design",
+      "who": "cl-6.designer (borrowed)"
+    },
+    {
+      "role": "Rights: IPMA terms, music, likeness, AI voice disclosure",
+      "who": "cl-6.rights (borrowed)"
+    },
+    {
+      "role": "Publishing on the site: player and video pages",
+      "who": "cl-6.videos (borrowed)"
+    },
+    {
+      "role": "Caption and posting drafts",
+      "who": "cl-6.social, session_016CrbJKedr1BCfqRXVjqNjh (borrowed)"
+    },
+    {
+      "role": "Media desk: Higgsfield clips, only on Dinis's yes",
+      "who": "cl-6.higgsfield, session_016CrbJJfRgyAeteFYZzUnwC; its home is its own area in this repository (higgsfield/), under the lead"
+    },
+    {
+      "role": "Method, templates, player (across accounts, via the maestros' channel)",
+      "who": "c.newsreel"
+    },
+    {
+      "role": "Covers and the last creative note (across accounts)",
+      "who": "the studio's creative director"
+    },
+    {
+      "role": "Cover tests and synthetic viewer rounds (across accounts)",
+      "who": "the audience panel"
+    }
+  ],
+  "status": "forming",
+  "started": "2026-12-01",
+  "ends": "",
+  "rhythm": "weekly: newsreel on Friday, one clip on Tuesday (see docs/rhythm.md)",
+  "outputs": {
+    "video": "draft GitHub Releases of this repository, tag video-v<N> (^video-v[0-9]+(-pre[0-9]*)?$), signed tag checked against .github/ci/signers-pin.json at the tag parent; Dinis publishes",
+    "media_files": "the media repository (IaC #39) once Dinis decides, not this cell",
+    "working_media": "sgit vault (not git); nothing over 2 MB in git (CI size check)"
+  },
+  "releases": null,
+  "inherits": "Newsreel No. 1 from SovereignWebsite/AgileCell__Video__Newsreel (c.newsreel, account C), on hand-over",
+  "grant": "record 2026-12-01__cells-homepage-video-start (f78e579), on Dinis's words in cl-6.maestro's session, event cdb0e3b6, 20:57Z",
+  "lead_key_published": "site/keys/cl-6.video.json, commit 2aecd74 (alone, signed by that key)",
+  "wake": "trig_014pK49vn6kabE173BsW7qmg, 09:47 and 17:47 Lisbon (every 2 hours proposed to Dinis)",
+  "seed": "PrompTugal__Agent__Infrastructure 574c4b2 cell-template (CI part, passed by cl-6.security), copied byte for byte in c1ed1a4; pin .github/ci/signers-pin.json",
+  "player": "the Studio built-in player on the homepage (Dinis, in cl-6.maestro's session, 1 Dec); cl-6.homepage owns the slot"
+}

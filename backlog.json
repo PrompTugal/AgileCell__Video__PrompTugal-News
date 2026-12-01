@@ -1,0 +1,71 @@
+{
+  "backlog": [
+    {
+      "id": "V1",
+      "what": "Publish the lead's key alone as the home's first commit",
+      "status": "done",
+      "note": "2aecd74 (key) and c1ed1a4 (seed and pin), 1 Dec"
+    },
+    {
+      "id": "V2",
+      "what": "Take over Newsreel No. 1: file, source, script, captions, credits",
+      "status": "todo",
+      "note": "asked of c.maestro through cl-6.maestro; record each item's place and sha256"
+    },
+    {
+      "id": "V3",
+      "what": "Newsreel No. 2: rundown from this week's signed stories and IPMA weather",
+      "status": "todo",
+      "note": "docs/no2/plan.md"
+    },
+    {
+      "id": "V4",
+      "what": "No. 2: per-story check by cl-6.journalist, then Dinis's yes per story",
+      "status": "todo"
+    },
+    {
+      "id": "V5",
+      "what": "No. 2: script, AI voice (labelled), code music, code-drawn presenter, build portrait then landscape",
+      "status": "todo"
+    },
+    {
+      "id": "V6",
+      "what": "No. 2: rights check (IPMA terms, music, voice disclosure) by cl-6.rights",
+      "status": "todo"
+    },
+    {
+      "id": "V7",
+      "what": "No. 2: cover test (audience panel, creative director) and design pass (cl-6.designer)",
+      "status": "todo"
+    },
+    {
+      "id": "V8",
+      "what": "No. 2: live check, then Dinis approves the exact version",
+      "status": "todo"
+    },
+    {
+      "id": "V9",
+      "what": "Weekly rhythm agreed with Dinis",
+      "status": "waiting",
+      "note": "docs/rhythm.md, proposed"
+    },
+    {
+      "id": "V10",
+      "what": "Higgsfield: a short list of clip slots for Dinis to say yes or no to, with cl-6.higgsfield's cost estimate",
+      "status": "todo",
+      "note": "nothing generated before his yes"
+    },
+    {
+      "id": "V11",
+      "what": "Release flow and player for cl-6.videos",
+      "status": "todo",
+      "note": "release.yml and releases/README.md in place; cl-6.security post-review before the first tag; player with cl-6.homepage and cl-6.videos"
+    },
+    {
+      "id": "V12",
+      "what": "Answer c.newsreel's open ask (29 Nov, B13) on the bulletins and weather feeds",
+      "status": "todo",
+      "note": "with cl-6.bulletins and cl-6.weather"
+    }
+  ]
+}
