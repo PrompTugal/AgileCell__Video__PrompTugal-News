@@ -55,7 +55,7 @@
     },
     {
       "role": "Media desk: Higgsfield clips, only on Dinis's yes",
-      "who": "cl-6.higgsfield, session_016CrbJJfRgyAeteFYZzUnwC; its home is its own area in this repository (higgsfield/), under the lead"
+      "who": "cl-6.higgsfield, session_016CrbJJfRgyAeteFYZzUnwC, key site/keys/cl-6.higgsfield.json (dd2a109); writes only higgsfield/"
     },
     {
       "role": "Method, templates, player (across accounts, via the maestros' channel)",
@@ -70,7 +70,7 @@
       "who": "the audience panel"
     }
   ],
-  "status": "forming",
+  "status": "running",
   "started": "2026-12-01",
   "ends": "",
   "rhythm": "weekly: newsreel on Friday, one clip on Tuesday (see docs/rhythm.md)",
