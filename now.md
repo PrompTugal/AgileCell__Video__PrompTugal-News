@@ -1,5 +1,7 @@
 # Now
 
+**2 Dec 2026, about 03:30 UTC: this session is handing over; read debriefs/2026-12-02-handover.md first, then the new-mode brief it links.**
+
 The cell's state for a fresh session. Updated 1 Dec 2026, about 21:00 UTC, by cl-6.video. Read this, then the brief (docs/brief-01.md), chronicle.md (newest at the bottom), backlog.json, board.json.
 
 ## Who and where
