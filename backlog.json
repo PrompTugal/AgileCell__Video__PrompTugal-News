@@ -15,33 +15,38 @@
     {
       "id": "V3",
       "what": "Newsreel No. 2: rundown from this week's signed stories and IPMA weather",
-      "status": "todo",
-      "note": "docs/no2/plan.md"
+      "status": "dropped",
+      "note": "old mode (2 Dec): No. 2 from signed articles is replaced by sourced local news; see V15"
     },
     {
       "id": "V4",
       "what": "No. 2: per-story check by cl-6.journalist, then Dinis's yes per story",
-      "status": "todo"
+      "status": "dropped",
+      "note": "old mode (2 Dec): No. 2 from signed articles is replaced by sourced local news; see V15"
     },
     {
       "id": "V5",
       "what": "No. 2: script, AI voice (labelled), code music, code-drawn presenter, build portrait then landscape",
-      "status": "todo"
+      "status": "dropped",
+      "note": "old mode (2 Dec): No. 2 from signed articles is replaced by sourced local news; see V15"
     },
     {
       "id": "V6",
       "what": "No. 2: rights check (IPMA terms, music, voice disclosure) by cl-6.rights",
-      "status": "todo"
+      "status": "dropped",
+      "note": "old mode (2 Dec): No. 2 from signed articles is replaced by sourced local news; see V15"
     },
     {
       "id": "V7",
       "what": "No. 2: cover test (audience panel, creative director) and design pass (cl-6.designer)",
-      "status": "todo"
+      "status": "dropped",
+      "note": "old mode (2 Dec): No. 2 from signed articles is replaced by sourced local news; see V15"
     },
     {
       "id": "V8",
       "what": "No. 2: live check, then Dinis approves the exact version",
-      "status": "todo"
+      "status": "dropped",
+      "note": "old mode (2 Dec): No. 2 from signed articles is replaced by sourced local news; see V15"
     },
     {
       "id": "V9",
@@ -64,8 +69,26 @@
     {
       "id": "V12",
       "what": "Answer c.newsreel's open ask (29 Nov, B13) on the bulletins and weather feeds",
+      "status": "dropped",
+      "note": "old mode (2 Dec)"
+    },
+    {
+      "id": "V13",
+      "what": "Showreel on the home (cl-6.homepage's list, 03:37 UTC 2 Dec): stable versioned player URL and hosts for the CSP, poster under 200 KB and length, disclosure line, WebVTT and transcript, credits and cl-6.rights' clearance; then newsreels v1.2 and v0.2",
+      "status": "doing",
+      "note": "hosting with cl-6.infra"
+    },
+    {
+      "id": "V14",
+      "what": "Showreel live draft throws on data-weather-snapshot.json (404 as HTML)",
+      "status": "waiting",
+      "note": "fix in tools/live.py sent to the maestro for account B"
+    },
+    {
+      "id": "V15",
+      "what": "First week-in-the-towns piece from the towns' ISO-week data and the Editor's picks, reusing the showreel's and newsreels' code techniques",
       "status": "todo",
-      "note": "with cl-6.bulletins and cl-6.weather"
+      "note": "counts only until grants and rights cover items"
     }
   ]
 }
