@@ -76,7 +76,7 @@
       "id": "V13",
       "what": "Showreel on the home (cl-6.homepage's list, 03:37 UTC 2 Dec): stable versioned player URL and hosts for the CSP, poster under 200 KB and length, disclosure line, WebVTT and transcript, credits and cl-6.rights' clearance; then newsreels v1.2 and v0.2",
       "status": "doing",
-      "note": "hosting with cl-6.infra"
+      "note": "hosting route (cl-6.infra's view, 03:40 UTC 2 Dec; its successor decides): copy the approved cut into PrompTugal__Media__Videos as showreel-v<N>/ (MP4, poster, VTT), served at media.agent.promptugal.news; no IaC needed. That host's certificate was still *.github.io at 03:40, so it fails TLS until fixed. Nothing before Dinis approves a cut."
     },
     {
       "id": "V14",

@@ -16,6 +16,7 @@ For this cell:
 
 ## Open
 - Showreel live draft JSON errors: traced to tools/live.py in SovereignWebsite/AgileCell__Video__PrompTugal-Showreel (0e8e4b1) not copying production/data-weather-snapshot.json; one-line fix sent to cl-6.homepage and to cl-6.maestro to relay to account B (b.showreel). Outside this cell's grant.
+- Showreel hosting: cl-6.infra's view (03:40, its successor decides) is a numbered folder showreel-v<N>/ in PrompTugal__Media__Videos at media.agent.promptugal.news, one PrompTugal host for the CSP, no IaC. That host's certificate was still *.github.io at 03:40 (TLS fails). cl-6.homepage keeps a labelled placeholder until Dinis approves a cut.
 - Wake trig_014pK49vn6kabE173BsW7qmg: paused; the maestro moves it on Dinis's word.
 - Still waiting on Dinis (cl-6.decisions, video-cell-items): weekly rhythm (now to follow the ISO weeks), Higgsfield slots and limit, exact-version rule.
 
